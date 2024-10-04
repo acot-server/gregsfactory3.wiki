@@ -1,16 +1,36 @@
 # Essential Mods
 ## Gregtech
 - [GTM Things](https://www.curseforge.com/minecraft/mc-mods/gtmthings): Additional Hatches and wireless energy
-## Create
+- [GT--](https://www.curseforge.com/minecraft/mc-mods/gt): Ad Astra, Supplementaries, CC
+## [Create](https://www.curseforge.com/minecraft/mc-mods/create)
+- [Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition)
+- [Create Encased](https://www.curseforge.com/minecraft/mc-mods/create-encased)
+- [Create Deco](https://www.curseforge.com/minecraft/mc-mods/create-deco)
+- [Railway Navigators](https://www.curseforge.com/minecraft/mc-mods/create-railways-navigator)
+- [Copycats+](https://www.curseforge.com/minecraft/mc-mods/copycats)
+- [Interiors](https://www.curseforge.com/minecraft/mc-mods/interiors)
+- [Steam 'n' Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails)
+- 
 
 ## Computer Craft
 ## Avaritia
-- Applied Energestics
+- [Applied Energestics](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)
 	- [Me Requester](https://www.curseforge.com/minecraft/mc-mods/merequester)
-	- 
+	- [ExtendedAE](https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider)
+	- [MEGA Cells](https://www.curseforge.com/minecraft/mc-mods/mega-cells)
+	- [Modern AE2 Additions](https://www.curseforge.com/minecraft/mc-mods/modern-ae2-additions)
+- [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs)
 
-
-# Performance Mods
+# Performance & Fixes Mods
+## Fixes
+- [Max Health Fix](https://www.curseforge.com/minecraft/mc-mods/max-health-fix): recommended by apotheosis
+- [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports)
+## Performance
+- [Ferrite Core](https://www.curseforge.com/minecraft/mc-mods/ferritecore): server ram usage reduced
+- [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix): modrinth only
+- [Modern Fix](https://www.curseforge.com/minecraft/mc-mods/modernfix): client loading
+- [Radium](https://www.curseforge.com/minecraft/mc-mods/radium-reforged)
+- [Redirector](https://www.curseforge.com/minecraft/mc-mods/redirector)
 
 # Generation Mods
 ## Surface Biomes
@@ -32,28 +52,65 @@
 	- [FD Compat](https://curseforge.com/minecraft/mc-mods/irons-spells-delight)
 	- [KubeJS Compat](https://curseforge.com/minecraft/mc-mods/kubejs-irons-spells)
 	- [Create Compat](https://legacy.curseforge.com/minecraft/mc-mods/create-wizardry)
-- 
+	- [Galosphere Compat](https://www.curseforge.com/minecraft/mc-mods/galosphere-spellbooks)
+	- 
+- [Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)
+	- [FD Compat](https://www.curseforge.com/minecraft/mc-mods/mowzies-delight)
 ## Rocks & Ores & Geodes
 - [More Geodes Reforged](https://www.curseforge.com/minecraft/mc-mods/more-geodes-reforged)
 - 
 ## Structures
 - [Better Archeology](https://www.curseforge.com/minecraft/mc-mods/better-archeology)
+- [Villagers plus](https://www.curseforge.com/minecraft/mc-mods/villagersplus-forge)
 # Supplementary Mods
 
 - [Extra Compat](https://www.curseforge.com/minecraft/mc-mods/extra-compat)
+- [Building Gadgets 2](https://www.curseforge.com/minecraft/mc-mods/building-gadgets)
+- [Immersive Aircraft](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft)
+	- [ResourcePack to make it look more create](https://www.curseforge.com/minecraft/texture-packs/create-immersive-aircrafts-resource-pack)
+	- [Man of Many Planes](https://modrinth.com/mod/man-of-many-planes): modrinth addon for 2 more planes
+- [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
+- [Redstone Pen](https://www.curseforge.com/minecraft/mc-mods/redstone-pen)
+	- [Resource pack: Create Style](https://www.curseforge.com/minecraft/texture-packs/redstone-pen-revamped)
+- [Torch Master](https://www.curseforge.com/minecraft/mc-mods/torchmaster)
+- [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones)
 ## Food
-- [Farmer's Delight]
-	- ~~[Miner's Delight](https://www.curseforge.com/minecraft/mc-mods/miners-delight-plus)~~
-## Automation
+- [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
+	- [Miner's Delight+](https://www.curseforge.com/minecraft/mc-mods/miners-delight-plus)
+	- [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite)
+	- [Create Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen)
+- [Right Click Harvest](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest)
+## Tech
 - [Productive Bees](https://curseforge.com/minecraft/mc-mods/productivebees) (GT compat with Gregified Integrations)
 - [Railcraft Reborn](https://www.curseforge.com/minecraft/mc-mods/railcraft-reborn/files/5650737)
-- 
+- [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra) (GT compat with GT--)
+	- [FD](https://www.curseforge.com/minecraft/mc-mods/ad-astra-delight)
+	- [Create Compat](https://www.curseforge.com/minecraft/mc-mods/create-ad-astra-compat)
+- [Botania]
+	- [Applied Botanics](https://www.curseforge.com/minecraft/mc-mods/applied-botanics-addon)
+	- 
+## Magic
+- [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
+	- [Apotheotic Additions](https://www.curseforge.com/minecraft/mc-mods/apotheotic-additions): create, FD, EnderIO, Create, Ars, alex's mod compat
+- [Tetra](https://www.curseforge.com/minecraft/mc-mods/tetra)
+	- [Tetracelium](https://www.curseforge.com/minecraft/mc-mods/tetracelium): addon for apotheosis, Farmer's delight and botania
+	- [Tetra's Extra](https://www.curseforge.com/minecraft/mc-mods/tetra-extras): addon for L_Enders Cataclysm, Create, Quark
+	- [Ad Tetra](https://www.curseforge.com/minecraft/mc-mods/ad-tetra): addon for Ad Astra
+	- [Tetranomicon](https://www.curseforge.com/minecraft/mc-mods/tetranomicon): addon for create, quark, galosphere, ecologics, create, Ad Astra
 
 ## Storage
 - [Functional Storage](https://www.curseforge.com/minecraft/mc-mods/functional-storage)
 	- [GregTech Compat](https://www.curseforge.com/minecraft/mc-mods/functional-gregtech-drawers)
 - [Tom's Simple Storage](https://www.curseforge.com/minecraft/mc-mods/toms-storage)
 	- [Create Compatibility](https://www.curseforge.com/minecraft/mc-mods/create-contraption-terminals)
+- [Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)
+- [Ender Tanks](https://www.curseforge.com/minecraft/mc-mods/endertanks)
+- [Ender Chests](https://www.curseforge.com/minecraft/mc-mods/enderchests)
+- [Integrated Dynamics](https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics)
+- [Sophisticated backpack](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks)
+	- [Resourcepack create style](https://www.curseforge.com/minecraft/texture-packs/create-sophisticated-backpacks)
+	- [Resourcepack better ui](https://www.curseforge.com/minecraft/texture-packs/moonsu-better-gui-for-sophisticated-backpacks)
+- [Trash Cans](https://www.curseforge.com/minecraft/mc-mods/trash-cans)
 ## Decoration
 - [Every Compat (Wood Good)](https://www.curseforge.com/minecraft/mc-mods/every-compat)
 - [Supplementaries](https://www.curseforge.com/minecraft/mc-mods/supplementaries)
@@ -61,6 +118,10 @@
 	- [FD Compat](https://www.curseforge.com/minecraft/mc-mods/supplementariess-delight)
 	- [Squared](https://www.curseforge.com/minecraft/mc-mods/supplementaries-squared)
 - [Builders Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/buildersaddition)
+- [Advanced Chimneys](https://www.curseforge.com/minecraft/mc-mods/advanced-chimneys)
+- [Dramatic Doors](https://www.curseforge.com/minecraft/mc-mods/dramatic-doors): 3 blocks tall door
+- [Domum Ornamentum](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum)
+- 
 # QOL Mods
 ## Server (Both)
  - Projet Odyssey
@@ -71,11 +132,42 @@
  - [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) 
 	 - [Just Enough Effect Descriptions](https://curseforge.com/minecraft/mc-mods/just-enough-effect-descriptions-jeed)
 		 - [MEED](https://curseforge.com/minecraft/mc-mods/moderately-enough-effect-descriptions-meed-a-jeed-addon)
-		 - 
- - [Better Foliage Renewed](https://www.curseforge.com/minecraft/mc-mods/better-foliage-renewed)
- - 
+	 - [EMI trades](https://www.curseforge.com/minecraft/mc-mods/emi-trades-villager-trading-emi-plugin)
+	 - [Roughly Enough Resources](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-resources)
+	 - [REI Plugin Compatibilities](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items-hacks)
+	 - [Roughly Enough professions](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-professions-rep)
+- [FTB Ultimine](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge)
+- [Better Foliage Renewed](https://www.curseforge.com/minecraft/mc-mods/better-foliage-renewed)
+- [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit)
+- [Chunk Loaders](https://www.curseforge.com/minecraft/mc-mods/chunk-loaders): random tick included
+- [Lootr](https://www.curseforge.com/minecraft/mc-mods/lootr)
+-  [Jade](https://www.curseforge.com/minecraft/mc-mods/jade)
+	- [Jade Addons](https://www.curseforge.com/minecraft/mc-mods/jade-addons): create, supplementaries, lootr, enderio compat
 ## Client Only
-
+- [Legendary Tooltips](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips)
+- [Advancement plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)
+- [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
+- [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
+- [Build Guide](https://www.curseforge.com/minecraft/mc-mods/build-guide)
+- [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)
+- [Eating Animation](https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge)
+- [Immersive UI](https://www.curseforge.com/minecraft/mc-mods/immersive-ui): animation of inventory
+- [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks-refoxed)
+- [Loot Journal](https://www.curseforge.com/minecraft/mc-mods/loot-journal)
+- [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks)
+- [Traveler's Titles](https://www.curseforge.com/minecraft/mc-mods/travelers-titles)
+- [Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
+- [Xaero's Worldmap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
+## Performance
+- [Embeddium](https://www.curseforge.com/minecraft/mc-mods/embeddium)
+	- [Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged)
+	- [Rubidum Extra](https://www.curseforge.com/minecraft/mc-mods/rubidium-extra)
+- [Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling)
+- [ImmediatelyFast](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast)
+- [Yeetus Experimentus](https://www.curseforge.com/minecraft/mc-mods/yeetusexperimentus)
+- [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus): shaders
 
 # Notes
-- No Tetra (because of apotheosis incompatibility)
+- [Ksyxis](https://www.curseforge.com/minecraft/mc-mods/ksyxis): unnecessary on server it seems like since it's on world loading
+- Project Red ?
+- Qilby Core
