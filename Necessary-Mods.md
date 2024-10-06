@@ -24,7 +24,7 @@
 	- [MEGA Cells](https://www.curseforge.com/minecraft/mc-mods/mega-cells)
 	- [Modern AE2 Additions](https://www.curseforge.com/minecraft/mc-mods/modern-ae2-additions)
 	- [Wireless Terminals](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals)
-- [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs)
+[KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs)
 
 # Performance & Fixes Mods
 ## Fixes
@@ -43,7 +43,6 @@
 ## Surface Biomes
 - [Regions Unexplored](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored)
 	- [Blooming Nature](https://www.curseforge.com/minecraft/mc-mods/lets-do-bloomingnature) - Compatible base
-	- 
 ## Cave Biomes
 - [Galosphere](https://www.curseforge.com/minecraft/mc-mods/galosphere)
 	- [FD Compat](https://curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on)
@@ -72,9 +71,6 @@
 
 - [Extra Compat](https://www.curseforge.com/minecraft/mc-mods/extra-compat)
 - [Building Gadgets 2](https://www.curseforge.com/minecraft/mc-mods/building-gadgets)
-- [Immersive Aircraft](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft)
-	- [ResourcePack to make it look more create](https://www.curseforge.com/minecraft/texture-packs/create-immersive-aircrafts-resource-pack)
-	- [Man of Many Planes](https://modrinth.com/mod/man-of-many-planes): modrinth addon for 2 more planes
 - [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
 - [Redstone Pen](https://www.curseforge.com/minecraft/mc-mods/redstone-pen)
 	- [Resource pack: Create Style](https://www.curseforge.com/minecraft/texture-packs/redstone-pen-revamped)
@@ -93,7 +89,7 @@
 - [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra) (GT compat with GT--)
 	- [FD](https://www.curseforge.com/minecraft/mc-mods/ad-astra-delight)
 	- [Create Compat](https://www.curseforge.com/minecraft/mc-mods/create-ad-astra-compat)
-- [Botania]
+- [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 	- [Applied Botanics](https://www.curseforge.com/minecraft/mc-mods/applied-botanics-addon)
 ## Magic
 - [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
@@ -130,10 +126,10 @@
 # QOL Mods
 ## Server (Both)
  - Projet Odyssey
-	 - [https://modrinth.com/mod/cadmus](https://modrinth.com/mod/cadmus "https://modrinth.com/mod/cadmus")
-	 - [https://modrinth.com/mod/prometheus](https://modrinth.com/mod/prometheus "https://modrinth.com/mod/prometheus")
-	 - [https://modrinth.com/mod/heracles](https://modrinth.com/mod/heracles "https://modrinth.com/mod/heracles")
-	 - [https://modrinth.com/mod/argonauts](https://modrinth.com/mod/argonauts "https://modrinth.com/mod/argonauts")
+	 - [Cadmus](https://www.curseforge.com/minecraft/mc-mods/cadmus)
+	 - [Prometheus](https://www.curseforge.com/minecraft/mc-mods/prometheus)
+	 - [Heracles](https://www.curseforge.com/minecraft/mc-mods/heracles)
+	 - [Argonauts](https://www.curseforge.com/minecraft/mc-mods/argonauts)
  - [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) 
 	 - [Just Enough Effect Descriptions](https://curseforge.com/minecraft/mc-mods/just-enough-effect-descriptions-jeed)
 		 - [MEED](https://curseforge.com/minecraft/mc-mods/moderately-enough-effect-descriptions-meed-a-jeed-addon)
@@ -181,4 +177,10 @@
 - [Ksyxis](https://www.curseforge.com/minecraft/mc-mods/ksyxis): unnecessary on server it seems like since it's on world loading
 - Project Red ?
 - Qilby Core
+
+-----
+# Refused Mods
+- [Immersive Aircraft](https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft)
+	- [ResourcePack to make it look more create](https://www.curseforge.com/minecraft/texture-packs/create-immersive-aircrafts-resource-pack)
+	- [Man of Many Planes](https://modrinth.com/mod/man-of-many-planes): modrinth addon for 2 more planes
 - [Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition)
