@@ -1,6 +1,6 @@
 # Essential Mods
 ## [Gregtech](https://www.curseforge.com/minecraft/mc-mods/gregtechceu-modern)
-- [GTM Things](https://www.curseforge.com/minecraft/mc-mods/gtmthings): Additional Hatches and wireless energy
+- [GTMThings](https://www.curseforge.com/minecraft/mc-mods/gtmthings): Additional Hatches and wireless energy
 - [GT--](https://www.curseforge.com/minecraft/mc-mods/gt): Ad Astra, Supplementaries, CC
 - [Gregified Integrations](https://www.curseforge.com/minecraft/mc-mods/gregified-integrations)
 ## [Create](https://www.curseforge.com/minecraft/mc-mods/create)
@@ -22,7 +22,7 @@
 	- [Me Requester](https://www.curseforge.com/minecraft/mc-mods/merequester)
 	- [ExtendedAE](https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider)
 	- [MEGA Cells](https://www.curseforge.com/minecraft/mc-mods/mega-cells)
-	- [Modern AE2 Additions](https://www.curseforge.com/minecraft/mc-mods/modern-ae2-additions)
+	- [Modern AE2 Additions](https://www.curseforge.com/minecraft/mc-mods/modern-ae2-additions) - Weird behaviour with curseforge
 	- [Wireless Terminals](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals)
 [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs)
 
@@ -34,7 +34,7 @@
 ## Performance
 - [Ferrite Core](https://www.curseforge.com/minecraft/mc-mods/ferritecore): server ram usage reduced
 - [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix): modrinth only
-- [Modern Fix](https://www.curseforge.com/minecraft/mc-mods/modernfix): client loading
+- [ModernFix](https://www.curseforge.com/minecraft/mc-mods/modernfix): client loading
 - [Radium](https://www.curseforge.com/minecraft/mc-mods/radium-reforged)
 - [Redirector](https://www.curseforge.com/minecraft/mc-mods/redirector)
 - [Fast Suite](https://www.curseforge.com/minecraft/mc-mods/fastsuite)
@@ -48,9 +48,12 @@
 	- [FD Compat](https://curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on)
 ## Nether
 ## End
+- [Outer End](https://www.curseforge.com/minecraft/mc-mods/the-outer-end)
+- [Better End Cities Vanilla](https://www.curseforge.com/minecraft/mc-mods/better-end-cities-vanilla)
+- [Bigger Better End Cities](https://www.curseforge.com/minecraft/mc-mods/bigger-better-end-cities)
 ## Mobs
 - [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
-	- [Region Unexplored Compat](https://www.curseforge.com/minecraft/customization/alexs-mobs-region-unexplored-compat)
+	- [Region Unexplored Compat](https://www.curseforge.com/minecraft/customization/alexs-mobs-region-unexplored-compat) - CONFIG
 - [L Ender's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/lendercataclysm)
 - [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
 	- [Cataclysm & Iron's Spells Compat](https://curseforge.com/minecraft/mc-mods/apotheosis-ascended)
@@ -70,8 +73,7 @@
 	- [Jungle Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples)
 	- [Extra](https://www.curseforge.com/minecraft/mc-mods/yungs-extras)
 	- [Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge)
-	- [Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds)
-	- [Caves](https://www.curseforge.com/minecraft/mc-mods/yungs-better-caves)
+	- [Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds
 	- [Dungeons](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons)
 	- [Nether Fortress](https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses)
 	- [Ocean Monuments](https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments)
@@ -84,17 +86,15 @@
 - [Building Gadgets 2](https://www.curseforge.com/minecraft/mc-mods/building-gadgets)
 - [Building Wands](https://www.curseforge.com/minecraft/mc-mods/building-wands)
 - [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
-- [Redstone Pen](https://www.curseforge.com/minecraft/mc-mods/redstone-pen)
-	- [Resource pack: Create Style](https://www.curseforge.com/minecraft/texture-packs/redstone-pen-revamped)
 - [Torch Master](https://www.curseforge.com/minecraft/mc-mods/torchmaster)
 - [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones)
-- [Crafting Station](https://www.curseforge.com/minecraft/mc-mods/crafting-station-jei-edition)
+
 ## Food
 - [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
 	- [Miner's Delight+](https://www.curseforge.com/minecraft/mc-mods/miners-delight-plus)
 	- [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite)
 	- [Create Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen)
-- [Right Click Harvest](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest)
+- [Right Click Harvest](https://www.curseforge.com/minecraft/mc-mods/right-click-get-crops)
 ## Tech
 - [Productive Bees](https://curseforge.com/minecraft/mc-mods/productivebees) (GT compat with Gregified Integrations)
 - [Railcraft Reborn](https://www.curseforge.com/minecraft/mc-mods/railcraft-reborn/files/5650737)
@@ -106,7 +106,6 @@
 - [Project Red Core](https://www.curseforge.com/minecraft/mc-mods/project-red-core)
 	- [Integration](https://www.curseforge.com/minecraft/mc-mods/project-red-integration)
 	- [Transmission](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission)
-	- [Compat](https://www.curseforge.com/minecraft/mc-mods/project-red-compat)
 	- [Fabrication](https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication)
 ## Magic
 - [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
@@ -150,7 +149,6 @@
  - [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) 
 	 - [Just Enough Effect Descriptions](https://curseforge.com/minecraft/mc-mods/just-enough-effect-descriptions-jeed)
 		 - [MEED](https://curseforge.com/minecraft/mc-mods/moderately-enough-effect-descriptions-meed-a-jeed-addon)
-	 - [EMI trades](https://www.curseforge.com/minecraft/mc-mods/emi-trades-villager-trading-emi-plugin)
 	 - [Roughly Enough Resources](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-resources)
 	 - [REI Plugin Compatibilities](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items-hacks)
 	 - [Roughly Enough professions](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-professions-rep)
@@ -200,3 +198,7 @@
 	- [ResourcePack to make it look more create](https://www.curseforge.com/minecraft/texture-packs/create-immersive-aircrafts-resource-pack)
 	- [Man of Many Planes](https://modrinth.com/mod/man-of-many-planes): modrinth addon for 2 more planes
 - [Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition)
+- [Redstone Pen](https://www.curseforge.com/minecraft/mc-mods/redstone-pen): project red is enough
+	- [Resource pack: Create Style](https://www.curseforge.com/minecraft/texture-packs/redstone-pen-revamped)
+- [EMI trades](https://www.curseforge.com/minecraft/mc-mods/emi-trades-villager-trading-emi-plugin)
+- [Crafting Station: jei edition](https://www.curseforge.com/minecraft/mc-mods/crafting-station-jei-edition)
