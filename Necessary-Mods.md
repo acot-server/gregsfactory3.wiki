@@ -66,11 +66,23 @@
 ## Structures
 - [Better Archeology](https://www.curseforge.com/minecraft/mc-mods/better-archeology)
 - [Villagers plus](https://www.curseforge.com/minecraft/mc-mods/villagersplus-forge)
-- [Yung's Better Everything]()
+- Yung's Better Everything
+	- [Jungle Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples)
+	- [Extra](https://www.curseforge.com/minecraft/mc-mods/yungs-extras)
+	- [Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge)
+	- [Strongholds](https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds)
+	- [Caves](https://www.curseforge.com/minecraft/mc-mods/yungs-better-caves)
+	- [Dungeons](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons)
+	- [Nether Fortress](https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses)
+	- [Ocean Monuments](https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments)
+	- [End Island](https://www.curseforge.com/minecraft/mc-mods/yungs-better-end-island)
+	- [Witch Huts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-witch-huts)
+	- [Desert Temples](https://www.curseforge.com/minecraft/mc-mods/yungs-better-desert-temples)
 # Supplementary Mods
 
 - [Extra Compat](https://www.curseforge.com/minecraft/mc-mods/extra-compat)
 - [Building Gadgets 2](https://www.curseforge.com/minecraft/mc-mods/building-gadgets)
+- [Building Wands](https://www.curseforge.com/minecraft/mc-mods/building-wands)
 - [Nature's Compass](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
 - [Redstone Pen](https://www.curseforge.com/minecraft/mc-mods/redstone-pen)
 	- [Resource pack: Create Style](https://www.curseforge.com/minecraft/texture-packs/redstone-pen-revamped)
@@ -91,6 +103,11 @@
 	- [Create Compat](https://www.curseforge.com/minecraft/mc-mods/create-ad-astra-compat)
 - [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 	- [Applied Botanics](https://www.curseforge.com/minecraft/mc-mods/applied-botanics-addon)
+- [Project Red Core](https://www.curseforge.com/minecraft/mc-mods/project-red-core)
+	- [Integration](https://www.curseforge.com/minecraft/mc-mods/project-red-integration)
+	- [Transmission](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission)
+	- [Compat](https://www.curseforge.com/minecraft/mc-mods/project-red-compat)
+	- [Fabrication](https://www.curseforge.com/minecraft/mc-mods/project-red-fabrication)
 ## Magic
 - [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
 	- [Apotheotic Additions](https://www.curseforge.com/minecraft/mc-mods/apotheotic-additions): create, FD, EnderIO, Create, Ars, alex's mod compat
@@ -175,7 +192,6 @@
 
 # Notes
 - [Ksyxis](https://www.curseforge.com/minecraft/mc-mods/ksyxis): unnecessary on server it seems like since it's on world loading
-- Project Red ?
 - Qilby Core
 
 -----
