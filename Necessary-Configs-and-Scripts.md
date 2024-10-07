@@ -1,6 +1,9 @@
 # General
 - Désactiver les RTP
 - Yeet all non-GT ores
+- Restreindre les chunk loaders
+- Ajouter les resourcespacks et shader + shaderconfig recommandée
+- Ajouter des contrôles recommandé pour les français (si possible de faire en mod optionnel)
 
 # GT
 - Prendre la config de Greg’s Factory 2
