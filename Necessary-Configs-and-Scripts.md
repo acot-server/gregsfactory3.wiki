@@ -9,9 +9,11 @@
 - Prendre la config de Greg’s Factory 2
 - Faire que les minerais GT puissent se générer dans tous les types de stones
 - Yeet World Accelerator
+- Ajouter les craft de productive bees dans les centrifuges de gregtech
 
 # Railcraft
 - Yeet World Spike
+- Remove steam oven
 
 # Create
 - Nerf les drop-drills: Lock derière MV (replace iron sheets by alu plates?)
@@ -51,3 +53,12 @@
 
 # Domum Ornamentum
 - Add all blocks be able to be used in the architects table
+# MEGA Cells
+- Ajouter les crafts du sky steel ingot dans le mixer
+- Ajouter le craft des cells infinis de cobblestone et eau
+# More Geodes
+- ajouter le crushing des crystaux dans gregtech (dans le macerator qui produit les mêmes que greg tech mais completement pur (pas de sous produit et qui donne plus en contrepartie))
+# Chunk Loader
+- Changer la config pour seulement 9 chunk par player
+# Ad Astra
+- remove compressor, water pump, solar panel

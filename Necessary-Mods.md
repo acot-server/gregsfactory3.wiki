@@ -94,6 +94,7 @@
 	- [Miner's Delight+](https://www.curseforge.com/minecraft/mc-mods/miners-delight-plus)
 	- [Farmer's Respite](https://www.curseforge.com/minecraft/mc-mods/farmers-respite)
 	- [Create Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen)
+	- [AE2 Addon](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-delight)
 - [Right Click Harvest](https://www.curseforge.com/minecraft/mc-mods/right-click-get-crops)
 ## Tech
 - [Productive Bees](https://curseforge.com/minecraft/mc-mods/productivebees) (GT compat with Gregified Integrations)
@@ -103,6 +104,7 @@
 	- [Create Compat](https://www.curseforge.com/minecraft/mc-mods/create-ad-astra-compat)
 - [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 	- [Applied Botanics](https://www.curseforge.com/minecraft/mc-mods/applied-botanics-addon)
+	- [FD Compat](https://www.curseforge.com/minecraft/mc-mods/botania-delight)
 - [Project Red Core](https://www.curseforge.com/minecraft/mc-mods/project-red-core)
 	- [Integration](https://www.curseforge.com/minecraft/mc-mods/project-red-integration)
 	- [Transmission](https://www.curseforge.com/minecraft/mc-mods/project-red-transmission)
@@ -115,6 +117,7 @@
 	- [Tetra's Extra](https://www.curseforge.com/minecraft/mc-mods/tetra-extras): addon for L_Enders Cataclysm, Create, Quark
 	- [Ad Tetra](https://www.curseforge.com/minecraft/mc-mods/ad-tetra): addon for Ad Astra
 	- [Tetranomicon](https://www.curseforge.com/minecraft/mc-mods/tetranomicon): addon for create, quark, galosphere, ecologics, create, Ad Astra
+	- [FD Compat](https://www.curseforge.com/minecraft/mc-mods/tetras-delight)
 
 ## Storage
 - [Functional Storage](https://www.curseforge.com/minecraft/mc-mods/functional-storage)
@@ -168,13 +171,14 @@
 - [Build Guide](https://www.curseforge.com/minecraft/mc-mods/build-guide)- recommended
 - [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)- recommended
 - [Eating Animation](https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge)- optional
-- [Immersive UI](https://www.curseforge.com/minecraft/mc-mods/immersive-ui): animation of inventory
+- [Immersive UI](https://www.curseforge.com/minecraft/mc-mods/immersive-ui): animation of inventory - optional
 - [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks-refoxed)- recommended
 - [Loot Journal](https://www.curseforge.com/minecraft/mc-mods/loot-journal)- optional
 - [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks)- recommended
 - [Traveler's Titles](https://www.curseforge.com/minecraft/mc-mods/travelers-titles)- optional
 - [Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)- recommended
 - [Xaero's Worldmap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)- recommended
+	- [Xaero's Waystones](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap-world-map-waystones-compability) -recommended
 - [Fresh Animations Resourcepack](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) - recommended
 - [Model Gap Fix](https://www.curseforge.com/minecraft/mc-mods/model-gap-fix): if you have noticeable seams on blocks and items - optional
 ## Performance
