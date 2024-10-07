@@ -159,33 +159,30 @@
 - [Lootr](https://www.curseforge.com/minecraft/mc-mods/lootr)
 - [Jade](https://www.curseforge.com/minecraft/mc-mods/jade)
 	- [Jade Addons](https://www.curseforge.com/minecraft/mc-mods/jade-addons): create, supplementaries, lootr, enderio compat
-- [FTB Backups 2](https://www.curseforge.com/minecraft/mc-mods/ftb-backups-2)
-- 
+- [FTB Backups 2](https://www.curseforge.com/minecraft/mc-mods/ftb-backups-2) - server
 ## Client Only
-- [Legendary Tooltips](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips)
-- [Advancement plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)
-- [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
-- [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
-- [Build Guide](https://www.curseforge.com/minecraft/mc-mods/build-guide)
-- [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)
-- [Eating Animation](https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge)
+- [Legendary Tooltips](https://www.curseforge.com/minecraft/mc-mods/legendary-tooltips)- optional
+- [Advancement plaques](https://www.curseforge.com/minecraft/mc-mods/advancement-plaques)- optional
+- [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions) - recommended
+- [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)- recommended
+- [Build Guide](https://www.curseforge.com/minecraft/mc-mods/build-guide)- recommended
+- [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)- recommended
+- [Eating Animation](https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge)- optional
 - [Immersive UI](https://www.curseforge.com/minecraft/mc-mods/immersive-ui): animation of inventory
-- [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks-refoxed)
-- [Loot Journal](https://www.curseforge.com/minecraft/mc-mods/loot-journal)
-- [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks)
-- [Traveler's Titles](https://www.curseforge.com/minecraft/mc-mods/travelers-titles)
-- [Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
-- [Xaero's Worldmap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
-- [Fresh Animations Resourcepack](https://www.curseforge.com/minecraft/texture-packs/fresh-animations)
-- [Model Gap Fix](https://www.curseforge.com/minecraft/mc-mods/model-gap-fix): if you have noticeable seams on blocks and items
+- [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks-refoxed)- recommended
+- [Loot Journal](https://www.curseforge.com/minecraft/mc-mods/loot-journal)- optional
+- [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks)- recommended
+- [Traveler's Titles](https://www.curseforge.com/minecraft/mc-mods/travelers-titles)- optional
+- [Xaero's Minimap](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)- recommended
+- [Xaero's Worldmap](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)- recommended
+- [Fresh Animations Resourcepack](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) - recommended
+- [Model Gap Fix](https://www.curseforge.com/minecraft/mc-mods/model-gap-fix): if you have noticeable seams on blocks and items - optional
 ## Performance
 - [Embeddium](https://www.curseforge.com/minecraft/mc-mods/embeddium)
-	- [Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged)
-	- [Rubidum Extra](https://www.curseforge.com/minecraft/mc-mods/rubidium-extra)
 - [Entity Culling](https://www.curseforge.com/minecraft/mc-mods/entityculling)
 - [ImmediatelyFast](https://www.curseforge.com/minecraft/mc-mods/immediatelyfast)
 - [Yeetus Experimentus](https://www.curseforge.com/minecraft/mc-mods/yeetusexperimentus)
-- [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus): shaders
+- [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus): shaders - recomended
 - [FPS Reducer](https://www.curseforge.com/minecraft/mc-mods/fps-reducer)
 
 # Notes
@@ -202,3 +199,5 @@
 	- [Resource pack: Create Style](https://www.curseforge.com/minecraft/texture-packs/redstone-pen-revamped)
 - [EMI trades](https://www.curseforge.com/minecraft/mc-mods/emi-trades-villager-trading-emi-plugin)
 - [Crafting Station: jei edition](https://www.curseforge.com/minecraft/mc-mods/crafting-station-jei-edition)
+- [Dynamic Lights](https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged)
+- [Rubidum Extra](https://www.curseforge.com/minecraft/mc-mods/rubidium-extra)
