@@ -12,8 +12,9 @@
 - Ajouter les craft de productive bees dans les centrifuges de gregtech
 
 # Railcraft
-- Yeet World Spike
-- Remove steam oven
+- ~~Yeet World Spike~~
+- ~~Remove steam oven~~
+- ~~remove rolling machine and automatic rolling machine~~
 
 # Create
 - Nerf les drop-drills: Lock derière MV (replace iron sheets by alu plates?)
