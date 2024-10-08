@@ -1,6 +1,12 @@
 # General
 - Désactiver les RTP
 - Yeet all non-GT ores
+	- tin
+	- sulfur
+	- zinc
+	- silver
+	- nickel
+	- lead
 - Restreindre les chunk loaders
 - Ajouter les resourcespacks et shader + shaderconfig recommandée
 - Ajouter des contrôles recommandé pour les français (si possible de faire en mod optionnel)
@@ -8,6 +14,7 @@
 # GT
 - Prendre la config de Greg’s Factory 2
 - Faire que les minerais GT puissent se générer dans tous les types de stones
+	- argilite
 - Yeet World Accelerator
 - Ajouter les craft de productive bees dans les centrifuges de gregtech
 - Modifier le rubber tree pour être un arbre stylé
