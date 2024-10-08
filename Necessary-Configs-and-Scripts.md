@@ -10,6 +10,7 @@
 - Faire que les minerais GT puissent se générer dans tous les types de stones
 - Yeet World Accelerator
 - Ajouter les craft de productive bees dans les centrifuges de gregtech
+- Modifier le rubber tree pour être un arbre stylé
 
 # Railcraft
 - ~~Yeet World Spike~~
@@ -23,6 +24,8 @@
 
 # Ad Astra
 - Disable Etrionic Blast Furnace
+- remove compressor, water pump, solar panel
+- remove natural oil spawn, make ad astra fuel recipe in GT
 - Create Ore veins in ad Astra planets if necessary that are related to the planet types in Ad Astra (maybe removing already existing ones), (wikipedia lookup):
 	- Moon:
 		- Iron (Pyroxene/Olivine)
@@ -61,5 +64,5 @@
 - ajouter le crushing des crystaux dans gregtech (dans le macerator qui produit les mêmes que greg tech mais completement pur (pas de sous produit et qui donne plus en contrepartie))
 # Chunk Loader
 - Changer la config pour seulement 9 chunk par player
-# Ad Astra
-- remove compressor, water pump, solar panel
+# Integrated Dynamics
+- remove the biome and replace the tree of integrated dynamics with a big tree cool tree
