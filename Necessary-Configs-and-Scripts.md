@@ -75,3 +75,5 @@
 - remove the biome and replace the tree of integrated dynamics with a big tree cool tree
 # Vibrant Journeys
 - Biomes de regions unexplored
+# Applied Energetic 2 
+- Supprimer la météorite et faire les crafts gt des inscribers+ sky stone
