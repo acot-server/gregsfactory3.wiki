@@ -73,3 +73,5 @@
 - Changer la config pour seulement 9 chunk par player
 # Integrated Dynamics
 - remove the biome and replace the tree of integrated dynamics with a big tree cool tree
+# Vibrant Journeys
+- Biomes de regions unexplored
